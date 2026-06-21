@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aayushi Mody · Trade Surveillance Analyst</title>
+<link rel="stylesheet" href="site.css" />
+</head>
+<body>
+
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#EEEBE3"/>
+  <circle cx="34" cy="50" r="2" fill="#15130D"/>
+  <circle cx="50" cy="40" r="2" fill="#15130D"/>
+  <circle cx="64" cy="58" r="2" fill="#15130D"/>
+  <circle cx="58" cy="46" r="9" fill="none" stroke="#15130D" stroke-width="1.4"/>
+  <path d="M58 33v6M58 53v6M45 46h6M65 46h6" stroke="#15130D" stroke-width="1.2"/>
+</svg>
+</template>
+
+<!-- ── top bar ─────────────────────────────────────────────── -->
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">Aayushi Mody<span class="sub">Trade Surveillance</span></div>
+    <nav class="nav">
+      <a href="#work">Work</a>
+      <a href="#detection">Detection</a>
+      <a href="#skills">Skills</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ── hero ────────────────────────────────────────────────── -->
+<section class="hero" data-screen-label="Hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="wrap">
+    <div class="nameplate">
+      <span class="np-name">Aayushi Mody</span>
+      <span class="np-kick"><span class="dot"></span> Market Abuse &amp; Conduct Risk · EMEA</span>
+    </div>
+    <h1>Reading the market<br />for what's real.</h1>
+    <div class="role">Trade Surveillance Analyst · Investment Management</div>
+    <p class="lede">Five-plus years across a Tier-1 global investment bank and frontline finance, reconstructing complex cross-asset trades to tell genuine market risk from the noise.</p>
+    <div class="meta">
+      <span><b>BNP Paribas</b> · Trade Surveillance Officer</span>
+      <span>Equities · FX · Fixed Income · Commodities</span>
+      <span class="loc">Leicester, UK</span>
+    </div>
+    <div class="legend">
+      <span><i class="lg-noise"></i> Automated alert</span>
+      <span><i class="lg-flag"></i> Escalated to L2</span>
+    </div>
+  </div>
+</section>
+
+<div class="rule-wrap"><hr class="rule" /></div>
+
+<!-- ── summary / dual perspective ──────────────────────────── -->
+<section class="sec" id="about" data-screen-label="About">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="idx">01</span> The combined value</div>
+      <h2>Two vantage points on the same trade.</h2>
+      <p>Most analysts see one side. A foundation in frontline banking and accounting, paired with back-end regulatory surveillance, means a trade can be read from both the client's intent and the regulator's lens.</p>
+    </div>
+
+    <div class="two about-two" style="align-items:center;">
+      <div class="vantage reveal">
+        <div class="van van-client">
+          <span class="van-dot"></span>
+          <h3>Frontline · Commercial</h3>
+          <p>End-to-end P&amp;L, tax strategy, loan processing and wealth advisory. The view from where trades begin, and why clients place them.</p>
+          <div class="yr">Accounting &amp; Retail Banking · 2 yrs</div>
+        </div>
+        <div class="van van-reg">
+          <span class="van-dot"></span>
+          <h3>Back-end · Regulatory</h3>
+          <p>Alert triage, pattern analysis and escalation at a Tier-1 bank, using SMARTS and Actimize across asset classes. The view from where trades are scrutinised.</p>
+          <div class="yr">Trade Surveillance, EMEA · 3.5+ yrs</div>
+        </div>
+      </div>
+      <div class="figure globe-fig reveal" style="height:440px;">
+        <div class="cap"><span class="t">Global cross-asset order flow</span><span class="s">drag to rotate</span></div>
+        <canvas id="globe-canvas" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+        <div class="foot"><span>Equities · FX · Fixed Income · Commodities</span><span class="tag">live</span></div>
+      </div>
+    </div>
+
+    <div class="synth reveal">Reconstructing complex trades with deep financial fluency, <span class="hl">separating genuine market risk from noise to protect institutional integrity.</span></div>
+  </div>
+</section>
+
+<!-- ── stat strip ──────────────────────────────────────────── -->
+<section>
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="cell">
+        <span class="cell-idx">01</span>
+        <div class="n"><span data-count="5.5" data-dec="1" data-suffix="+">0</span></div>
+        <div class="l">Years across finance &amp; compliance</div>
+        <canvas class="spark" data-spark="area"></canvas>
+      </div>
+      <div class="cell">
+        <span class="cell-idx">02</span>
+        <div class="n"><span data-count="3.5" data-dec="1" data-suffix="+">0</span></div>
+        <div class="l">Years trade surveillance, EMEA region</div>
+        <canvas class="spark" data-spark="bars"></canvas>
+      </div>
+      <div class="cell">
+        <span class="cell-idx">03</span>
+        <div class="n"><span data-count="4">0</span></div>
+        <div class="l">Asset classes monitored cross-market</div>
+        <canvas class="spark" data-spark="segments"></canvas>
+      </div>
+      <div class="cell">
+        <span class="cell-idx">04</span>
+        <div class="n"><span data-count="6">0</span></div>
+        <div class="l">Professional certifications held</div>
+        <canvas class="spark" data-spark="ring"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── detection ───────────────────────────────────────────── -->
+<section class="sec" id="detection" data-screen-label="Detection">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="idx">02</span> How the tape gets read</div>
+      <h2>Finding intent inside the order flow.</h2>
+      <p>Automated scenarios surface thousands of alerts. The work is the disposition: structured due diligence on price moves, volume spikes, news correlation and a client's trading history, deciding what's genuine and what escalates.</p>
+    </div>
+
+    <!-- spoofing -->
+    <div class="two">
+      <div class="reveal">
+        <div class="kicker"><span class="dot"></span> Pattern · Spoofing &amp; Layering</div>
+        <h3 style="font-size:26px;font-weight:700;letter-spacing:-0.02em;margin:18px 0 14px;line-height:1.1;">Orders that were never meant to fill.</h3>
+        <p style="color:var(--mute);max-width:46ch;font-size:17px;">A trader stacks large bids to push the price, then cancels them before execution. The size looks like demand; the cancellations reveal there was no genuine intent. Reconstructing the order and execution data exposes the manipulation.</p>
+        <ul style="list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px;color:var(--ink);font-size:15px;">
+          <li style="display:flex;gap:12px;"><span style="color:var(--faint);font-variant-numeric:tabular-nums;">→</span> Phantom depth builds on the bid</li>
+          <li style="display:flex;gap:12px;"><span style="color:var(--faint);font-variant-numeric:tabular-nums;">→</span> Price lifts as the book reacts</li>
+          <li style="display:flex;gap:12px;"><span style="color:var(--faint);font-variant-numeric:tabular-nums;">→</span> Orders cancelled, price reverts. Escalate to L2</li>
+        </ul>
+      </div>
+      <div class="figure" style="height:380px;">
+        <div class="cap"><span class="t">Order book · live reconstruction</span><span class="s">EQ · LSE</span></div>
+        <canvas id="spoof-canvas" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+        <div class="foot"><span id="spoof-tape">monitoring</span><span class="tag">surveillance</span></div>
+      </div>
+    </div>
+
+    <!-- scan -->
+    <div class="two" style="margin-top:72px;">
+      <div class="figure" style="height:340px;order:2;">
+        <div class="cap"><span class="t">Daily review sweep</span><span class="s"><span id="scan-count">0</span> alerts</span></div>
+        <canvas id="scan-canvas" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+        <div class="foot"><span>Resolving: <b id="scan-pattern" style="color:var(--ink);">cross-asset alerts</b></span><span class="tag">L1 disposition</span></div>
+      </div>
+      <div class="reveal" style="order:1;">
+        <div class="kicker"><span class="dot"></span> Scope · Cross-asset</div>
+        <h3 style="font-size:26px;font-weight:700;letter-spacing:-0.02em;margin:18px 0 14px;line-height:1.1;">Most alerts are noise. A few aren't.</h3>
+        <p style="color:var(--mute);max-width:46ch;font-size:17px;">Systematic review of order and execution data across Equities, FX, Fixed Income and Commodities, surfacing indicators of insider dealing, front-running, spoofing and manipulation, while reducing unnecessary escalations through structured due diligence.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;">
+          <span class="tag">Insider dealing</span>
+          <span class="tag">Front-running</span>
+          <span class="tag">Spoofing</span>
+          <span class="tag">Wash trades</span>
+          <span class="tag">Marking the close</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule-wrap"><hr class="rule" /></div>
+
+<!-- ── experience ──────────────────────────────────────────── -->
+<section class="sec" id="work" data-screen-label="Work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="idx">03</span> Experience</div>
+      <h2>Where the work happened.</h2>
+      <p>Two roles, one discipline: reading financial activity for what it really means. Pick a role, then step through the work. Each task plays out live.</p>
+    </div>
+
+    <div class="xp-step reveal"><span class="xp-step-no">1</span> Choose a role &mdash; <b>then explore the tasks under it</b></div>
+    <div class="xp-tabs reveal" role="tablist">
+      <button class="xp-tab" data-role-tab="bnp">
+        <span class="xp-tab-role">Trade Surveillance Officer</span>
+        <span class="xp-tab-org">BNP Paribas · India (EMEA Region)</span>
+        <span class="xp-tab-when">Jun 2022 – Oct 2025</span>
+        <span class="xp-tab-count">5 tasks to explore</span>
+      </button>
+      <button class="xp-tab" data-role-tab="acct">
+        <span class="xp-tab-role">Accountant</span>
+        <span class="xp-tab-org">DM Ganatra &amp; Co.</span>
+        <span class="xp-tab-when">Oct 2020 – Mar 2022</span>
+        <span class="xp-tab-count">4 tasks to explore</span>
+      </button>
+    </div>
+
+    <div class="xp-step reveal"><span class="xp-step-no">2</span> Tap any task below &mdash; <b>each one animates live on the right</b></div>
+    <div class="xp-stage-wrap reveal">
+      <div class="xp-acts">
+        <div class="xp-hint"><span class="xp-hint-mark"></span> Every task is clickable. Step through them one by one so nothing gets missed.</div>
+        <div class="xp-group" data-role-group="bnp">
+          <button class="xp-act" data-anim="triage" data-desc="Automated scenarios surface thousands of alerts a day. The work is sorting the genuine signals from the noise, fast and accurately.">Alert triage &amp; L1 disposition</button>
+          <button class="xp-act" data-anim="pattern" data-desc="Reading price against volume in Bloomberg, SMARTS and Actimize to surface the anomalies that deserve a closer look.">Trade-pattern analysis</button>
+          <button class="xp-act" data-anim="diligence" data-desc="Price-movement checks, volume spikes, news correlation and client trading history, all before anything escalates.">Structured due diligence</button>
+          <button class="xp-act" data-anim="escalate" data-desc="Packaging a well-substantiated case file and routing it from Level 1 review through to Level 2 compliance.">Escalation to Level 2</button>
+          <button class="xp-act" data-anim="dashboard" data-desc="Alert volumes, escalation ratios and SLA adherence, summarised monthly to support management reporting.">Surveillance dashboards</button>
+        </div>
+        <div class="xp-group" data-role-group="acct">
+          <button class="xp-act" data-anim="doc" data-desc="End-to-end Income Tax Return filing for individuals and small businesses, reconciled and submitted on time.">Income tax returns</button>
+          <button class="xp-act" data-anim="gst" data-desc="Monthly and quarterly GST filings, reviewing sales, purchase registers and input tax credits to minimise reporting errors.">GST returns</button>
+          <button class="xp-act" data-anim="compare" data-desc="Modelling old versus new tax regime against each client's income structure to find the most efficient outcome.">Tax-regime advisory</button>
+          <button class="xp-act" data-anim="reconcile" data-desc="Matching bank statements against the books, line by line, until every entry ties out.">Bank reconciliation</button>
+        </div>
+        <p class="xp-desc-line"><span id="xp-desc"></span></p>
+      </div>
+      <div class="figure xp-fig" style="height:440px;">
+        <canvas id="xp-stage" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule-wrap"><hr class="rule" /></div>
+
+<!-- ── skills ──────────────────────────────────────────────── -->
+<section class="sec" id="skills" data-screen-label="Skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="idx">04</span> Competencies &amp; toolset</div>
+      <h2>The instruments of the trade.</h2>
+      <p>Six core competencies, each rendered as a live instrument. Hover any card to bring it forward.</p>
+    </div>
+
+    <div class="art-grid reveal">
+      <article class="art-card" data-tilt="8" data-art-host>
+        <div class="art-shine" data-tilt-shine></div>
+        <canvas data-art="detection"></canvas>
+        <div class="art-meta"><span class="art-no">01</span><h3>Market abuse detection</h3></div>
+      </article>
+      <article class="art-card" data-tilt="8" data-art-host>
+        <div class="art-shine" data-tilt-shine></div>
+        <canvas data-art="surveillance"></canvas>
+        <div class="art-meta"><span class="art-no">02</span><h3>Trade surveillance</h3></div>
+      </article>
+      <article class="art-card" data-tilt="8" data-art-host>
+        <div class="art-shine" data-tilt-shine></div>
+        <canvas data-art="capital"></canvas>
+        <div class="art-meta"><span class="art-no">03</span><h3>Capital markets</h3></div>
+      </article>
+      <article class="art-card" data-tilt="8" data-art-host>
+        <div class="art-shine" data-tilt-shine></div>
+        <canvas data-art="analysis"></canvas>
+        <div class="art-meta"><span class="art-no">04</span><h3>Financial analysis</h3></div>
+      </article>
+      <article class="art-card" data-tilt="8" data-art-host>
+        <div class="art-shine" data-tilt-shine></div>
+        <canvas data-art="banking"></canvas>
+        <div class="art-meta"><span class="art-no">05</span><h3>Retail banking</h3></div>
+      </article>
+      <article class="art-card" data-tilt="8" data-art-host>
+        <div class="art-shine" data-tilt-shine></div>
+        <canvas data-art="accounting"></canvas>
+        <div class="art-meta"><span class="art-no">06</span><h3>Accounting &amp; tax</h3></div>
+      </article>
+    </div>
+
+    <div class="tool-cols reveal">
+      <div class="tool-block">
+        <h3><span class="tb-dot tb-flag"></span> Technical tools</h3>
+        <ul class="tool-list">
+          <li><span class="tn">NASDAQ SMARTS</span><span class="tm">Market surveillance</span></li>
+          <li><span class="tn">Actimize</span><span class="tm">Abuse detection</span></li>
+          <li><span class="tn">Bloomberg &amp; Refinitiv</span><span class="tm">Market data</span></li>
+          <li><span class="tn">FXT &amp; FXO</span><span class="tm">FX monitoring</span></li>
+          <li><span class="tn">Winman CA-ERP</span><span class="tm">Tax &amp; accounts</span></li>
+          <li><span class="tn">MRX systems</span><span class="tm">Risk monitoring</span></li>
+        </ul>
+      </div>
+      <div class="tool-block">
+        <h3><span class="tb-dot tb-cleared"></span> Certifications</h3>
+        <ul class="tool-list">
+          <li><span class="tn">Bloomberg Market Concepts</span><span class="tm">BMC</span></li>
+          <li><span class="tn">Financial Markets</span><span class="tm">Yale</span></li>
+          <li><span class="tn">Investment Management Spec.</span><span class="tm">Specialisation</span></li>
+          <li><span class="tn">Excel for Financial Analysis</span><span class="tm">Applied</span></li>
+          <li><span class="tn">Intro to Risk Management</span><span class="tm">Foundations</span></li>
+          <li><span class="tn">Intro to Generative AI</span><span class="tm">Emerging tech</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule-wrap"><hr class="rule" /></div>
+
+<!-- ── research ────────────────────────────────────────────── -->
+<section class="sec" id="research" data-screen-label="Research">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="idx">05</span> Academic research</div>
+      <h2>An investment thesis, tracked.</h2>
+      <p>A diversified 5-stock large-cap portfolio analysed against the NIFTY 50, supported by fundamental valuation, financial-statement analysis and data visualisation.</p>
+    </div>
+
+    <div class="two" style="align-items:center;">
+      <div class="figure pf-fig" style="height:360px;background:var(--paper);">
+        <div class="cap">
+          <span class="t">Model portfolio vs NIFTY 50</span>
+          <span class="pf-legend">
+            <span class="lg"><i class="sw sw-pf"></i> Portfolio</span>
+            <span class="lg"><i class="sw sw-bm"></i> NIFTY 50</span>
+          </span>
+        </div>
+        <div class="pf-plot">
+          <svg id="pf-svg"></svg>
+        </div>
+        <div class="foot"><span>11 weeks tracked · weekly close</span><span class="tag">+13.21%</span></div>
+      </div>
+      <div class="reveal">
+        <div style="font-size:clamp(56px,9vw,92px);font-weight:700;letter-spacing:-0.04em;line-height:1;font-variant-numeric:tabular-nums;">+<span data-count="13.21" data-dec="2">0</span>%</div>
+        <div style="color:var(--mute);margin-top:8px;font-size:15px;letter-spacing:0.04em;">Annual return · diversified large-cap portfolio</div>
+        <h3 style="font-size:22px;font-weight:700;letter-spacing:-0.02em;margin:34px 0 12px;">Equity research &amp; sector rotation.</h3>
+        <p style="color:var(--mute);max-width:46ch;font-size:16.5px;">Fundamental analysis on NSE large-caps, including HDFC Bank, Infosys and HUL, using ROE, P/E and Debt/Equity. A model portfolio tracked over 10 weeks surfaced sector-rotation trends driven by quarterly earnings and macro indicators.</p>
+        <div class="kicker" style="margin-top:24px;"><span class="dot"></span> Stock-pitch competition finalist · top 10% of cohort</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule-wrap"><hr class="rule" /></div>
+
+<!-- ── education & awards ─────────────────────────────────── -->
+<section class="sec" id="education" data-screen-label="Education">
+  <div class="wrap">
+    <div class="edu">
+      <div>
+        <div class="eyebrow reveal" style="margin-bottom:30px;"><span class="idx">06</span> Education</div>
+        <div class="item reveal">
+          <h4>Mumbai University</h4>
+          <div class="sub">2018–2021</div>
+          <div class="deg">Bachelor's in Investment Management <span class="grade">First</span></div>
+          <div class="subj-chips stagger">
+            <span class="chip">Financial Markets &amp; Institutions</span>
+            <span class="chip">Derivatives</span>
+            <span class="chip">Risk Management</span>
+            <span class="chip">Investment Analysis</span>
+            <span class="chip">Portfolio Management</span>
+          </div>
+        </div>
+        <div class="item reveal">
+          <h4>Mumbai University</h4>
+          <div class="sub">2016–2018</div>
+          <div class="deg">Higher Secondary Certificate <span class="grade">First</span></div>
+          <div class="subj-chips stagger">
+            <span class="chip">Financial Accounting</span>
+            <span class="chip">Economics</span>
+            <span class="chip">Business Studies</span>
+            <span class="chip">Business Mathematics</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow reveal" style="margin-bottom:30px;">Awards &amp; achievements</div>
+        <div class="awards stagger">
+          <div class="award award-feature">
+            <div class="aw-mk">01</div>
+            <div class="aw-body">
+              <h4 class="aw-title">Investment competition finalist</h4>
+              <p>Placed in the top tier of the university's graduate stock-pitch competition, presenting a data-backed investment thesis and sector-rotation strategy to faculty and industry professionals.</p>
+              <div class="aw-tags"><span>Top 10% of cohort</span><span>Stock pitch</span></div>
+            </div>
+          </div>
+          <div class="award">
+            <div class="aw-mk">02</div>
+            <div class="aw-body">
+              <h4 class="aw-title">Academic excellence</h4>
+              <p>Consistently ranked in the top 10% of the cohort across core graduate modules: Financial Risk Management, Corporate Accounting and Advanced Financial Analysis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── contact / footer ───────────────────────────────────── -->
+<section class="foot" id="contact" data-screen-label="Contact">
+  <div class="wrap">
+    <div class="eyebrow reveal" style="margin-bottom:28px;"><span class="idx">07</span> Get in touch</div>
+    <h2 class="reveal">Let's talk<br />surveillance.</h2>
+    <div class="contact reveal">
+      <a href="mailto:aayushimody27@gmail.com">aayushimody27@gmail.com</a>
+      <a href="https://www.linkedin.com/in/aayushi-mody-a3920222a/" target="_blank" rel="noopener">LinkedIn</a>
+      <span>Leicester, UK</span>
+    </div>
+
+    <div class="end">
+      <div class="langs">
+        <span>English</span><span>Hindi</span><span>Marathi</span><span>Gujarati</span>
+      </div>
+      <a href="Cosmic Scale.html">A sense of scale · an interlude in circles →</a>
+    </div>
+    <div style="margin-top:30px;color:var(--faint);font-size:12px;letter-spacing:0.06em;">© 2026 Aayushi Mody · Trade Surveillance &amp; Conduct Risk</div>
+  </div>
+</section>
+
+<script src="site.js"></script>
+<script src="globe.js"></script>
+<script src="experience.js"></script>
+<script src="competency.js"></script>
+<script src="cursor.js"></script>
+
+<!-- ── tweaks panel (theme / signal) ──────────────────────── -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<div id="tweak-root"></div>
+<script type="text/babel">
+const PORTFOLIO_TWEAKS = /*EDITMODE-BEGIN*/{
+  "theme": "Dark",
+  "signal": "Signal"
+}/*EDITMODE-END*/;
+
+const SIGNALS = {
+  Mono:   { flag: '', soft: '' },                                  // inherit theme ink
+  Signal: { flag: '#CE4B33', soft: 'rgba(206,75,51,0.12)' },       // restrained vermilion
+};
+
+function TweakApp() {
+  const [t, setTweak] = useTweaks(PORTFOLIO_TWEAKS);
+  React.useEffect(() => {
+    document.documentElement.setAttribute('data-theme', t.theme === 'Dark' ? 'dark' : 'light');
+  }, [t.theme]);
+  React.useEffect(() => {
+    const s = SIGNALS[t.signal] || SIGNALS.Mono;
+    const root = document.documentElement;
+    if (s.flag) { root.style.setProperty('--flag', s.flag); root.style.setProperty('--flag-soft', s.soft); }
+    else { root.style.removeProperty('--flag'); root.style.removeProperty('--flag-soft'); }
+  }, [t.signal, t.theme]);
+
+  return (
+    <TweaksPanel>
+      <TweakSection label="Appearance" />
+      <TweakRadio label="Theme" value={t.theme} options={['Light', 'Dark']}
+                  onChange={(v) => setTweak('theme', v)} />
+      <TweakRadio label="Flag accent" value={t.signal} options={['Mono', 'Signal']}
+                  onChange={(v) => setTweak('signal', v)} />
+    </TweaksPanel>
+  );
+}
+ReactDOM.createRoot(document.getElementById('tweak-root')).render(<TweakApp />);
+</script>
+</body>
+</html>

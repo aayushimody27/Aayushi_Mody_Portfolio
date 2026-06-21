@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cosmic Scale — How big, how far</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0a0a0a; }
+  #root { position: fixed; inset: 0; }
+  * { box-sizing: border-box; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#ECE9E1"/>
+  <circle cx="38" cy="50" r="22" fill="#16140E"/>
+  <circle cx="74" cy="50" r="3" fill="#16140E"/>
+  <line x1="38" y1="50" x2="74" y2="50" stroke="#16140E" stroke-width="0.5" stroke-dasharray="2 2"/>
+</svg>
+</template>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="animations.jsx"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="cosmic-scenes.jsx"></script>
+
+<script type="text/babel">
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "theme": "Paper",
+  "motion": true
+}/*EDITMODE-END*/;
+
+const THEMES = {
+  Paper: {
+    paper: '#ECE9E1', ink: '#16140E', body: '#16140E',
+    mute: 'rgba(22,20,14,0.55)', faint: 'rgba(22,20,14,0.14)', glow: 'rgba(22,20,14,0.06)',
+  },
+  Void: {
+    paper: '#0B0B0C', ink: '#F1EEE6', body: '#F1EEE6',
+    mute: 'rgba(241,238,230,0.55)', faint: 'rgba(241,238,230,0.16)', glow: 'rgba(241,238,230,0.06)',
+  },
+};
+
+// scene windows (seconds) — slight overlaps avoided; each scene fades itself in/out
+const TL = [
+  [SceneIntro,   0.0,  4.6],
+  [SceneSun,     4.6, 12.2],
+  [SceneLight,  12.2, 20.0],
+  [SceneJupiter,20.0, 27.4],
+  [SceneMoon,   27.4, 34.4],
+  [SceneProxima,34.4, 42.0],
+  [SceneGalaxy, 42.0, 49.8],
+  [SceneOutro,  49.8, 54.6],
+];
+const DURATION = 54.6;
+
+function App() {
+  const [t, setTweak] = useTweaks(TWEAK_DEFAULTS);
+  const theme = { ...(THEMES[t.theme] || THEMES.Paper), motion: t.motion };
+
+  return (
+    <CosmicCtx.Provider value={theme}>
+      <Stage width={1280} height={720} duration={DURATION} background={theme.paper}
+             persistKey="cosmic" loop={true} autoplay={true}>
+        {TL.map(([Comp, s, e], i) => (
+          <Sprite key={i} start={s} end={e}><Comp /></Sprite>
+        ))}
+        {/* persistent footer rule + link */}
+        <div style={{ position: 'absolute', left: 64, bottom: 40, right: 64, height: 0,
+          borderTop: `1px solid ${theme.faint}` }} />
+        <a href="Aayushi Mody.html" style={{ position: 'absolute', right: 64, bottom: 50,
+          fontFamily: HELV, fontSize: 12, letterSpacing: '0.18em', textTransform: 'uppercase',
+          color: theme.mute, textDecoration: 'none' }}>
+          ← Aayushi Mody
+        </a>
+      </Stage>
+
+      <TweaksPanel>
+        <TweakSection label="Palette" />
+        <TweakRadio label="Theme" value={t.theme} options={['Paper', 'Void']}
+                    onChange={(v) => setTweak('theme', v)} />
+        <TweakSection label="Motion" />
+        <TweakToggle label="Ambient drift" value={t.motion}
+                     onChange={(v) => setTweak('motion', v)} />
+      </TweaksPanel>
+    </CosmicCtx.Provider>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>
